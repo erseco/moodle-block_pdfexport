@@ -54,7 +54,7 @@ final class backup_restore_test extends \advanced_testcase {
             [(int)$book->cmid, (int)$page->cmid, 999999]
         );
         // Default attribution plus overrides keyed by course module id, one of them unknown.
-        $config = unserialize(base64_decode($record->configdata));
+        $config = publication::get_course_block($record->id, $course->id)->config;
         $config->authors = "Ana\nBob";
         $config->license = 'cc_by';
         $config->covercss = ".pdfexport-cover-title {\n    color: #123456;\n}";
