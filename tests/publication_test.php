@@ -243,7 +243,7 @@ final class publication_test extends \advanced_testcase {
         $generator = $this->getDataGenerator()->get_plugin_generator('block_pdfexport');
         $course = $this->getDataGenerator()->create_course();
         $record = $generator->create_course_block($course, [3, 4]);
-        $config = unserialize(base64_decode($record->configdata));
+        $config = publication::get_course_block($record->id, $course->id)->config;
         $config->title = 'Mine';
         $config->authors = 'Ana';
         $config->license = 'cc_by';
