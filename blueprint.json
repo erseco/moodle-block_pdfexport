@@ -251,7 +251,7 @@
           "itemid": 0,
           "filename": "actividad-evaluable.elpx",
           "data": {
-            "url": "https://raw.githubusercontent.com/exelearning/moodle-mod_exelearning/main/research/fixtures/elpx/actividad-evaluable.elpx"
+            "url": "https://raw.githubusercontent.com/erseco/moodle-block_pdfexport/main/tests/fixtures/actividad-evaluable.elpx"
           }
         }
       ]
