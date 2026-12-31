@@ -3,7 +3,8 @@
 [![Moodle Plugin CI](https://github.com/erseco/moodle-block_pdfexport/actions/workflows/ci.yml/badge.svg)](https://github.com/erseco/moodle-block_pdfexport/actions/workflows/ci.yml)
 [![codecov](https://codecov.io/gh/erseco/moodle-block_pdfexport/graph/badge.svg)](https://codecov.io/gh/erseco/moodle-block_pdfexport)
 [![Latest release](https://img.shields.io/github/v/release/erseco/moodle-block_pdfexport?include_prereleases)](https://github.com/erseco/moodle-block_pdfexport/releases)
-[![Preview in Moodle Playground](https://img.shields.io/badge/Preview-Moodle%20Playground-f98012?logo=moodle)](https://moodle-playground.com/?blueprint-url=https://raw.githubusercontent.com/erseco/moodle-block_pdfexport/refs/heads/main/blueprint.json)
+
+<a href="https://moodle-playground.com/?blueprint-url=https://raw.githubusercontent.com/erseco/moodle-block_pdfexport/refs/heads/main/blueprint.json"><img src="https://raw.githubusercontent.com/ateeducacion/action-moodle-playground-pr-preview/refs/heads/main/assets/playground-preview-button.svg" alt="Try it in Moodle Playground" width="224"></a>
 
 `block_pdfexport` lets teachers choose which course resources to publish, and lets
 students download them as PDF: one resource at a time, or the whole selection as a
